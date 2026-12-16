@@ -9,7 +9,6 @@ cmocka
 commitizen
 coveragerc
 creds
-cuda
 dashcam
 dbeaver
 docstrings
